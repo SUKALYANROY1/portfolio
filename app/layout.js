@@ -32,9 +32,10 @@ export default function RootLayout({ children }) {
             <span>{profile.name} <span className="footer-location">· {profile.location}</span></span>
             <a href={profile.github}>GitHub <ArrowUpRight size={15} aria-hidden="true" /></a>
           </div>
-          <p className="container credits">
-            3D models: <a href="https://sketchfab.com/3d-models/gaming-desktop-pc-d1d8282c9916438091f11aeb28787b66">“Gaming Desktop PC”</a> by <a href="https://sketchfab.com/Yolala1232">Yolala1232</a> and <a href="https://sketchfab.com/3d-models/stylized-planet-789725db86f547fc9163b00f302c3e70">“Stylized planet”</a> by <a href="https://sketchfab.com/cmzw">cmzw</a>, licensed under <a href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
-          </p>
+          <details className="container credits">
+            <summary>3D credits</summary>
+            <p>3D models: <a href="https://sketchfab.com/3d-models/gaming-desktop-pc-d1d8282c9916438091f11aeb28787b66">“Gaming Desktop PC”</a> by <a href="https://sketchfab.com/Yolala1232">Yolala1232</a> and <a href="https://sketchfab.com/3d-models/stylized-planet-789725db86f547fc9163b00f302c3e70">“Stylized planet”</a> by <a href="https://sketchfab.com/cmzw">cmzw</a>, licensed under <a href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+          </details>
         </footer>
       </body>
     </html>
